@@ -1,0 +1,39 @@
+name: Publier les reels Eclosia
+
+# Créneau : 18:00 heure de Paris (hiver UTC+1 = 17:00 UTC, été UTC+2 = 16:00 UTC).
+# Plusieurs passages décalés : GitHub saute souvent les crons à l'heure pile.
+on:
+  schedule:
+    - cron: "2,9,17,31,46 16,17 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publier ce qui est dû
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PAGE_ID: ${{ secrets.PAGE_ID }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 publier_du.py
+      - name: Enregistrer le planning
+        run: |
+          git config user.name "eclosia-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet planning.json; then
+            git add planning.json
+            git commit -m "Publication : mise à jour du planning"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
