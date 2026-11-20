@@ -2,6 +2,7 @@ name: Publier les reels Eclosia
 
 # Créneau : 18:00 heure de Paris (hiver UTC+1 = 17:00 UTC, été UTC+2 = 16:00 UTC).
 # Plusieurs passages décalés : GitHub saute souvent les crons à l'heure pile.
+# (20/11/2026 : workflow re-poussé, le cron ne s'était jamais enregistré)
 on:
   schedule:
     - cron: "2,9,17,31,46 16,17 * * *"

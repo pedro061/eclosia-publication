@@ -7,7 +7,7 @@
   "video": "reel.mp4",
   "couverture": "cover_choc.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "PUBLIÉ (manuel)",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "ERREUR API: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AsoQf9__twL6oa8E3PX-PO2\"}}"
@@ -22,7 +22,8 @@
     "ERREUR": "ERREUR API: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AzbrDpnFj5VTPOGD7Pg7PTT\"}}"
    }
   },
-  "publie_le": "2026-11-20T17:10:19+00:00"
+  "publie_le": "2026-11-20T17:10:19+00:00",
+  "note": "API Meta bloquée (vérification compte dev) ; reel publié à la main sur instagram.com le 20/11 vers 18 h 20, sans story ni Facebook"
  },
  {
   "tag": "reel-20261121-1800",
