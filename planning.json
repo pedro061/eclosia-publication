@@ -7,8 +7,22 @@
   "video": "reel.mp4",
   "couverture": "cover_choc.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "ÉCHEC",
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AsoQf9__twL6oa8E3PX-PO2\"}}"
+   },
+   "reel_facebook": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AL9DBHFOvi1dqLmEmK6psFK\"}}"
+   },
+   "story_instagram": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AzKp9pv_LgsyDfahDcZDfVD\"}}"
+   },
+   "story_facebook": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AzbrDpnFj5VTPOGD7Pg7PTT\"}}"
+   }
+  },
+  "publie_le": "2026-11-20T17:10:19+00:00"
  },
  {
   "tag": "reel-20261121-1800",
