@@ -1,0 +1,29 @@
+name: Surveiller la publication Eclosia
+
+# Lancé par cron-job.org (workflow_dispatch, body {"ref":"main","inputs":{"mode":"..."}}) :
+#   mode=rapport tous les jours à 19:05 Paris, mode=jeton chaque lundi à 10:05 Paris.
+# En cas de problème le job échoue et GitHub envoie un e-mail.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "jeton ou rapport"
+        required: true
+        default: rapport
+
+permissions:
+  contents: read
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Contrôle
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PAGE_ID: ${{ secrets.PAGE_ID }}
+          MODE: ${{ inputs.mode }}
+        run: python3 surveiller.py "$MODE"
