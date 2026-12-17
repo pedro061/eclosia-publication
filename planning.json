@@ -869,8 +869,28 @@
   "video": "reel.mp4",
   "couverture": "cover.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18179752033458832"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122122122507540596",
+    "video_id": "1758809325826531"
+   },
+   "story_instagram": {
+    "id": "18122884042811350"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1188599067447125"
+   }
+  },
+  "publie_le": "2026-12-17T11:41:54+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "reel-20261217-2103",
