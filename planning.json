@@ -967,7 +967,29 @@
   "couverture": "cover.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "ERREUR": "gh release download : release not found"
+  },
+  "premier_essai": "2026-12-18T20:10:45+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-18T20:10:45+00:00",
+  "seulement": [
+   "reel_instagram",
+   "reel_facebook",
+   "story_instagram",
+   "story_facebook"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-18T20:10:45+00:00",
+    "rates": [
+     "reel_instagram",
+     "reel_facebook",
+     "story_instagram",
+     "story_facebook"
+    ]
+   }
+  ]
  },
  {
   "tag": "reel-20261219-1243",
