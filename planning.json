@@ -966,19 +966,28 @@
   "video": "reel.mp4",
   "couverture": "cover.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
-   "ERREUR": "gh release download : release not found"
+   "reel_instagram": {
+    "id": "18000256388847809",
+    "deja_en_ligne": true
+   },
+   "reel_facebook": {
+    "video_id": "1611443397691796",
+    "deja_en_ligne": true
+   },
+   "story_instagram": {
+    "id": "18454078618134931",
+    "deja_en_ligne": true
+   },
+   "story_facebook": {
+    "post_id": "1830045021580650",
+    "deja_en_ligne": true
+   }
   },
   "premier_essai": "2026-12-18T20:10:45+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-18T20:10:45+00:00",
-  "seulement": [
-   "reel_instagram",
-   "reel_facebook",
-   "story_instagram",
-   "story_facebook"
-  ],
+  "essais": 2,
+  "publie_le": "2026-12-18T20:14:48+00:00",
   "reprises": [
    {
     "le": "2026-12-18T20:10:45+00:00",
@@ -989,7 +998,8 @@
      "story_facebook"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": "gh release delete : release not found"
  },
  {
   "tag": "reel-20261219-1243",
