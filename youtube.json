@@ -3,7 +3,7 @@
  "chaine": "UCxY9hS8xKA6WOHFZFzBdDgw",
  "langue": "fr",
  "categorie": "22",
- "pause_jusqu_a": "2027-01-02T04:22:56+00:00",
+ "pause_jusqu_a": "2027-01-02T11:11:51+00:00",
  "videos": [
   {
    "tag": "reel-20261230-1238",
@@ -33,7 +33,9 @@
    "tag": "reel-20270106-2205",
    "heure": "2027-01-06T22:00:00+01:00",
    "titre": "7 phrases si l'année dernière vous a épuisée 🤍 #shorts",
-   "statut": "EN ATTENTE"
+   "statut": "ENVOYÉ",
+   "id": "K5CpsahE7gg",
+   "envoye_le": "2027-01-02T08:11:30+00:00"
   },
   {
    "tag": "reel-20270110-1228",
@@ -55,7 +57,9 @@
    "tag": "reel-20270113-2205",
    "heure": "2027-01-13T22:00:00+01:00",
    "titre": "9 phrases pour les matins sans énergie ☕ #shorts",
-   "statut": "EN ATTENTE"
+   "statut": "ENVOYÉ",
+   "id": "xtXoCpRDFwA",
+   "envoye_le": "2027-01-02T08:11:32+00:00"
   },
   {
    "tag": "reel-20270117-1238",
@@ -69,7 +73,9 @@
    "tag": "reel-20270120-2205",
    "heure": "2027-01-20T22:00:00+01:00",
    "titre": "10 douceurs à vous offrir cette semaine 🛁 #shorts",
-   "statut": "EN ATTENTE"
+   "statut": "ENVOYÉ",
+   "id": "Ddiignu5c7w",
+   "envoye_le": "2027-01-02T08:11:34+00:00"
   },
   {
    "tag": "reel-20270121-1231",
@@ -107,7 +113,9 @@
    "tag": "reel-20270127-2205",
    "heure": "2027-01-27T22:00:00+01:00",
    "titre": "8 phrases quand votre tête refait la journée 🌙 #shorts",
-   "statut": "EN ATTENTE"
+   "statut": "ENVOYÉ",
+   "id": "KUdwQAoi53U",
+   "envoye_le": "2027-01-02T08:11:37+00:00"
   },
   {
    "tag": "reel-20270128-1221",
@@ -273,37 +281,49 @@
    "tag": "reel-20270207-2100",
    "heure": "2027-02-07T21:04:00+01:00",
    "titre": "Le papillon qu'on a voulu aider 🦋 #shorts",
-   "statut": "EN ATTENTE"
+   "statut": "ENVOYÉ",
+   "id": "RlKDKP9Iulk",
+   "envoye_le": "2027-01-02T08:11:39+00:00"
   },
   {
    "tag": "reel-20270208-1219",
    "heure": "2027-02-08T12:21:00+01:00",
    "titre": "7 façons de commencer la journée sans téléphone 🌅 #shorts",
-   "statut": "EN ATTENTE"
+   "statut": "ENVOYÉ",
+   "id": "BCh10oIQG7s",
+   "envoye_le": "2027-01-02T08:11:42+00:00"
   },
   {
    "tag": "reel-20270208-2107",
    "heure": "2027-02-08T21:22:00+01:00",
    "titre": "Vous pleurez pour une publicité ? Ce n'est pas « pour rien » 💧 #shorts",
-   "statut": "EN ATTENTE"
+   "statut": "ENVOYÉ",
+   "id": "3TXBtCXeZxI",
+   "envoye_le": "2027-01-02T08:11:44+00:00"
   },
   {
    "tag": "reel-20270209-1237",
    "heure": "2027-02-09T12:39:00+01:00",
    "titre": "8 masques qu'on peut enlever aujourd'hui 🎭 #shorts",
-   "statut": "EN ATTENTE"
+   "statut": "ENVOYÉ",
+   "id": "6OBFSUACRvY",
+   "envoye_le": "2027-01-02T08:11:47+00:00"
   },
   {
    "tag": "reel-20270209-2106",
    "heure": "2027-02-09T20:53:00+01:00",
    "titre": "La carotte, l'œuf et le café ☕ #shorts",
-   "statut": "EN ATTENTE"
+   "statut": "ENVOYÉ",
+   "id": "cEpSbTv9Jcw",
+   "envoye_le": "2027-01-02T08:11:49+00:00"
   },
   {
    "tag": "reel-20270210-1219",
    "heure": "2027-02-10T12:23:00+01:00",
    "titre": "8 phrases à se dire quand l'angoisse monte 🌊 #shorts",
-   "statut": "EN ATTENTE"
+   "statut": "ENVOYÉ",
+   "id": "pbiMFsq8SnI",
+   "envoye_le": "2027-01-02T08:11:51+00:00"
   },
   {
    "tag": "reel-20270210-2112",
